@@ -1,8 +1,18 @@
-# Chris Seales's Tech Journal
+# Chris Seales's Tech Journal NET330-02F19
 ## Course Journal
-*  [[NET330-02]]
+*  [[Lab 2-1 Subnet Design]]
 
 
 ***
 
-* Topics
+*  [[Lab 3-1 DHCP Server]]
+
+
+***
+
+*  [[Lab 5-1 Static NAT]]
+
+
+***
+
+*  [[Lab 5-2 NAT PAT]]
