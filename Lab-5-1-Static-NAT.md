@@ -27,13 +27,13 @@
 * R0(config-if)#no shutdown
 * R0(config-if)#exit
 
-#On Router one
+# On Router one
 * R1(config)#ip route 30.0.0.0 255.0.0.0 20.0.0.1
 
-#On Router Zero
+# On Router Zero
 * R0(config)#ip route 50.0.0.0 255.0.0.0 20.0.0.2
 
-#On Router One
+# On Router One
 * R1(config)#interface fastEthernet 0/0
 * R1(config-if)#ip nat inside
 * R1(config-if)#exit
