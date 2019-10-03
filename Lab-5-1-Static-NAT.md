@@ -1,5 +1,5 @@
 * 10/2/19 Lab 5-1 NAT
-*On router one 
+* On router one 
 *Router>enable
 *Router#configure terminal
 *Router(config)#hostname R1
